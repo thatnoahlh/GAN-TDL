@@ -57,6 +57,7 @@ pip install --upgrade pip
 # Install PyTorch (adjust CUDA index URL for your GPU/cluster if needed)
 pip install torch torchvision --index-url [https://download.pytorch.org/whl/cu128](https://download.pytorch.org/whl/cu128)
 pip install -r requirements.txt
+```
 
 ## Dataset
 All experiments use Fashion-MNIST (60,000 training images, 10,000 test images), automatically downloaded via torchvision.datasets.FashionMNIST into data/ and resized to 32×32 normalized to [-1, 1]. Deterministic member/non-member splits for all (subset_size, seed) pairs are committed in results/splits/.
