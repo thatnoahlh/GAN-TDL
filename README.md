@@ -42,10 +42,12 @@ GAN-TDL/
 ├── data/                   # Local Fashion-MNIST download (gitignored)
 ├── checkpoints/            # Local .pt model checkpoints (gitignored)
 └── requirements.txt
+```
 
 ## Environment Setup
 \[Tested on Ubuntu \[WSL2\] with Python 3.10+ and an NVIDIA RTX 5070 \[CUDA 12.8\].\]
-```code git clone [https://github.com/thatnoahlh/GAN-TDL.git](https://github.com/thatnoahlh/GAN-TDL.git)
+```code
+git clone [https://github.com/thatnoahlh/GAN-TDL.git](https://github.com/thatnoahlh/GAN-TDL.git)
 cd GAN-TDL
 
 python3 -m venv .venv
@@ -92,16 +94,17 @@ python -m src.plot
 ### Code Quality
 
 ## References
-Chen et al. (2020), GAN-Leaks: A Taxonomy of Membership Inference Attacks against Generative Models, ACM CCS.
 
-Goodfellow et al. (2014), Generative Adversarial Nets, NeurIPS.
+- Chen et al. (2020), GAN-Leaks: A Taxonomy of Membership Inference Attacks against Generative Models, ACM CCS.
 
-Hayes et al. (2019), LOGAN: Membership Inference Attacks Against Generative Models, PoPETs.
+- Goodfellow et al. (2014), Generative Adversarial Nets, NeurIPS.
 
-Heusel et al. (2017), GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium, NeurIPS.
+- Hayes et al. (2019), LOGAN: Membership Inference Attacks Against Generative Models, PoPETs.
 
-Radford et al. (2015), Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks, arXiv.
+- Heusel et al. (2017), GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium, NeurIPS.
 
-Shokri et al. (2017), Membership Inference Attacks Against Machine Learning Models, IEEE S&P.
+- Radford et al. (2015), Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks, arXiv.
+
+- Shokri et al. (2017), Membership Inference Attacks Against Machine Learning Models, IEEE S&P.
 
 Xiao et al. (2017), Fashion-MNIST: A Novel Image Dataset for Benchmarking Machine Learning Algorithms, arXiv.
