@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+scikit-learn
+pyyaml
+matplotlib
+torchmetrics[image]
+torch-fidelity
+ruff

@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project-specific ignores
+.venv/
+data/*
+!data/.gitkeep
+checkpoints/
+!checkpoints/*
+*.pt
+*.pth
+*.out
+*.err
+.DS_Store
