@@ -1,6 +1,6 @@
 # GAN-TDL: When Do GANs Leak Their Training Data?
 
-**CSCI 581 — Machine Learning | Noah Humphrey & Camden**
+**CSCI 581 // Machine Learning | Noah Humphrey & Camden Bagwill**
 
 This repository investigates how a Deep Convolutional GAN's (DCGAN) vulnerability to **membership inference attacks (MIA)** changes as training set size shrinks and training progresses, and whether privacy leakage tracks sample quality (FID).
 
